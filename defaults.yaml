@@ -1,0 +1,12 @@
+citeproc: true
+toc: true
+
+metadata:
+  title: "Языки представления знаний"
+  author: "Виталий Алексеевич Тузов"
+  lang: ru-RU
+  bibliography: references.bib
+  link-citations: true
+
+input-files:
+  - book.md
